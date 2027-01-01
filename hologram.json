@@ -2,7 +2,7 @@
  "hologram": 1,
  "root": "05393409d291731dbd910eddfe4e16fec33ece40a1f7596a123db6d32aaa96de",
  "n": 95,
- "storage": 89,
+ "storage": 61,
  "r": 3,
  "self": {
   "name": "code",
@@ -400,6 +400,12 @@
    "cluster": ""
   },
   {
+   "name": "fond-host",
+   "desc": "CORS-хост минус-фонда дома (Н-10 · ADR-0007): Pages отдаёт ACAO:* для лестницы WebAudio плееров",
+   "lang": "Python",
+   "cluster": ""
+  },
+  {
    "name": "nemoy-svidetel",
    "desc": "НЕМОЙ СВИДЕТЕЛЬ · Genesis Engine — свидетель = сведёт. Branch Reconciliation Engine v0.8.3: неразрушающее сведение ветвей становления. H_до ⊆ H_после.",
    "lang": "Python",
@@ -410,6 +416,12 @@
    "desc": "КНИГА ПОЛИМАТ-ЯДРА",
    "lang": "Python",
    "cluster": ""
+  },
+  {
+   "name": "singulyar-llm",
+   "desc": "Локальная модель СИНГУЛЯРА: Qwen2.5-0.5B-Instruct GGUF частями + инструкционный слой (ОБУЧЕНИЕ). Веса Apache-2.0, генерация — в браузере человека.",
+   "lang": "Python",
+   "cluster": "SINGULAR"
   }
  ]
 }
